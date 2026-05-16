@@ -15,7 +15,8 @@ public class MainActivity extends Activity {
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
 
         GLSurfaceView view = new GLSurfaceView(this);
-        view.setRenderer(new SquareRenderer());
+// Înlocuiește linia veche de setRenderer cu aceasta:
+        view.setRenderer(new SquareRenderer(this.getApplicationContext()));
         setContentView(view);
     }
 }
